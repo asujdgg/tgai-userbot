@@ -2,16 +2,26 @@
 node_modules/
 
 # 敏感凭证与会话
-.ai-session
 .env
+.env.*
+!.env.example
+.ai-session
+.accounts/
 
 # 配置与数据
 config.json
 banlist.json
 
+# 运行状态 / 看门狗 / 迁移临时文件
+.boot-guard.json
+.freeze-rollback.json
+.migrate-*
+index_test.mjs
+
 # 聊天记录与日志
 chatlog-*.log
 bot-*.log
+*.log
 
 # 用户自写说明书
 manual-user.txt
@@ -21,6 +31,10 @@ manual-admin.txt
 index.js.bak*
 index.js.ok
 config.json.ok
+*.patch
+
+# 分享副本（可选，不参与运行）
+share/
 
 # 系统文件
 .DS_Store

@@ -1,0 +1,22 @@
+{
+  "name": "tgai-userbot",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "基于 GramJS + Telegram Bot API 的多功能 Telegram AI 机器人",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "big-integer": "^1.6.52",
+    "dotenv": "^18.0.10",
+    "input": "^1.0.1",
+    "openai": "^7.65.0",
+    "ssh2": "^2.0.0",
+    "telegram": "^2.26.22"
+  }
+}
